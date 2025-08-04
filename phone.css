@@ -1,0 +1,59 @@
+/*navigation*/
+#navbar{
+    flex-direction: column;
+}
+#navbar ul li a{
+    font-size: 1rem;
+    padding: 0 7px;
+    padding-bottom: 8px;
+}
+
+/*home*/
+#Home{
+height: 280px;
+padding: 3px 68px;
+}
+#Home::before{
+height: 370px;
+flex-direction: column;
+}
+#Home p{
+font-size: 13px;
+}
+/*serives section*/
+
+#services{
+flex-direction: column;
+
+}
+#services .box img{ 
+  width: 100px;
+
+
+}
+/*client section*/
+
+#clients{
+flex-wrap: wrap;
+
+}
+#clients  img {
+    width: 66px;
+    padding: 6px;
+    height: auto;
+}
+/*contact*/
+#contact{
+    flex-wrap: wrap;
+}
+#contact img{
+    width: 60px;
+    padding: 2px 60px;
+}
+.h-primary{
+    font-size: 26px;
+}
+.btn{
+    font-size: 13px;
+    padding: 4px 8px;
+}
